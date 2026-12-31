@@ -1,0 +1,20 @@
+name: project 6
+on:
+    push:
+    workflow_dispatch:
+
+jobs:
+    build:
+          runs-on: ubuntu-latest
+          steps:
+            - name: datafetch
+              run: |
+                echo "Event name ${GITHUB_EVENT_NAME}"
+                echo Ref: ${GITHUB_REF}
+                echo SHA: ${GITHUB_SHA}
+                echo Github actor: ${GITHUB_ACTOR}
+                echo Github repository: ${GITHUB_REPOSITORY}
+            - name: get variable
+              run: echo "the variable value is ${{repository.My_VAR}}"
+
+              
