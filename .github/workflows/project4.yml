@@ -15,5 +15,5 @@ jobs:
           node-version: '24'  
       - name: install dependencies
         run: npm ci
-      - name: run test
-        run: npm lint 
+      - name: run lint
+        run: npm run lint 
